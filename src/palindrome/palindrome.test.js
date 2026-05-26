@@ -1,4 +1,4 @@
-import { isPalindrome } from '../src/palindrome.js'
+import { isPalindrome } from './palindrome.js'
 
 // RED   → write a failing test
 // GREEN → write the minimum code to make it pass
