@@ -1,0 +1,10 @@
+{
+  "name": "tdd-workshop",
+  "type": "module",
+  "scripts": {
+    "test": "vitest --watch"
+  },
+  "devDependencies": {
+    "vitest": "^2.0.0"
+  }
+}
